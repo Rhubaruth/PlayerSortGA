@@ -1,2 +1,2 @@
 # PlayerSortGA
-Uses some sort of genetic algorithm to sort players into kinda fair teams
+Sorting players into fair teams by their rank value.
